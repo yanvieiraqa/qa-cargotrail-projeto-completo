@@ -4,6 +4,12 @@ Projeto de portfólio de QA com um sistema de gestão de transportes (TMS) **fic
 
 O projeto foi pensado para dois usos: demonstrar planejamento, execução e documentação de testes e servir de **ambiente de treino** para quem quer estudar QA.
 
+## 🎥 Demonstração do sistema
+
+Confira o vídeo de apresentação do CargoTrail, com uma visão geral da interface, das principais funcionalidades e do fluxo de operação do sistema.
+
+https://github.com/user-attachments/assets/3ed29838-e110-4ebd-8cdb-78fdae5bc4d1
+
 ## Objetivo
 
 Praticar o ciclo completo de testes de um sistema com regras de negócio encadeadas: análise das regras, plano de testes, casos manuais, testes de API no Postman, registro de bugs, evidências, rastreabilidade e, na próxima etapa, automação.
